@@ -58,8 +58,3 @@ At EVON I am the only software and embedded developer (since November 2025).
 
 I like building real hardware and software solutions: EV systems, CAN, embedded
 displays and the apps that talk to them. If you have a project like that, get in touch.
-
-## Reach Me
-
-- **LinkedIn:** [linkedin.com/in/sande5h](https://www.linkedin.com/in/sande5h/)
-- **Email:** bhusalsandesh0@gmail.com
